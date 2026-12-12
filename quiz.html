@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة الدكتور يحيى محمود - الاختبار التفاعلي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+    <nav class="navbar">
+        <div class="nav-brand">منصة الدكتور يحيى محمود الرقمية</div>
+        <div class="user-menu">
+            <a href="lecture-view.html" class="btn-back">العودة للمحاضرة</a>
+        </div>
+    </nav>
+    <main class="container">
+        <div class="quiz-card">
+            <div class="quiz-header">
+                <h2>اختبار المحاضرة الأولى</h2>
+                <span class="timer">الوقت المتبقي: 10:00</span>
+            </div>
+            <form id="quiz-form">
+                <div class="question-block">
+                    <p class="question-text">1. ما هي الخطوة الأولى الموصى بها مسبقاً قبل أداء التمارين؟</p>
+                    <label class="option-label"><input type="radio" name="q1" value="a"> أ) قراءة ملخص المحاضرة والمذكرة بتمعن</label>
+                    <label class="option-label"><input type="radio" name="q1" value="b"> ب) الانتقال المباشر للاختبار دون مراجعة</label>
+                    <label class="option-label"><input type="radio" name="q1" value="c"> ج) تأجيل مراجعة الدرس للأسبوع القادم</label>
+                </div>
+                <div class="question-block">
+                    <p class="question-text">2. ما أهمية التطبيق العملي والحل التفاعلي؟</p>
+                    <label class="option-label"><input type="radio" name="q2" value="a"> أ) تثبيت الفهم والتأكد من استيعاب النقاط الرئيسية</label>
+                    <label class="option-label"><input type="radio" name="q2" value="b"> ب) حفظ الإجابات بشكل مجرد</label>
+                </div>
+                <button type="button" onclick="submitQuiz()" class="btn-primary">إنهاء الاختبار وإظهار النتيجة</button>
+            </form>
+            <div id="quiz-result" class="result-box" style="display:none;"></div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
